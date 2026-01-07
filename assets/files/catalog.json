@@ -6,7 +6,7 @@
       "desc": "Apple iPhone 13 2021 edition",
       "price": 999,
       "color": "#33505a",
-      "image": "assests/images/Product_1.jpg"
+      "image": "assets/images/Product_1.jpg"
     },
     {
       "id": 2,
@@ -14,7 +14,7 @@
       "desc": "Apple iPhone 14 Pro 2022 edition",
       "price": 1199,
       "color": "#000000",
-      "image": "assests/images/Product_2.jpg"
+      "image": "assets/images/Product_2.jpg"
     },
     {
       "id": 3,
@@ -22,7 +22,7 @@
       "desc": "Samsung Galaxy S21 2021 edition",
       "price": 799,
       "color": "#1c1c1c",
-      "image": "assests/images/Product_3.jpg"
+      "image": "assets/images/Product_3.jpg"
     },
     {
       "id": 4,
@@ -62,7 +62,7 @@
       "desc": "Dell XPS 13 Ultrabook",
       "price": 1099,
       "color": "#ffffff",
-      "image": "assets/images/Product_8.jpg"
+      "image": "assets/images/Product_7.jpg"
     },
     {
       "id": 9,
