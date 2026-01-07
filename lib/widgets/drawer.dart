@@ -4,7 +4,7 @@ import "package:flutter/material.dart";
 class MyDrawer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    final imageUrl = "https://notednames.com/ImgProfile/phfah_Adil%20Mirza.jpg ";
+    final imageUrl = "https://notednames.com/ImgProfile/phfah_Adil%20Mirza.jpg";
     return Drawer(
       child: Container(
         color: Colors.deepPurple,

@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 13",
+      "desc": "Apple iPhone 13 2021 edition",
+      "price": 999,
+      "color": "#33505a",
+      "image": "assests/images/Product_1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "iPhone 14 Pro",
+      "desc": "Apple iPhone 14 Pro 2022 edition",
+      "price": 1199,
+      "color": "#000000",
+      "image": "assests/images/Product_2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Samsung Galaxy S21",
+      "desc": "Samsung Galaxy S21 2021 edition",
+      "price": 799,
+      "color": "#1c1c1c",
+      "image": "assests/images/Product_3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Samsung Galaxy S22 Ultra",
+      "desc": "Samsung Galaxy S22 Ultra 2022 edition",
+      "price": 1299,
+      "color": "#2b2b2b",
+      "image": "assets/images/Product_4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Google Pixel 7",
+      "desc": "Google Pixel 7 flagship phone",
+      "price": 699,
+      "color": "#4285F4",
+      "image": "assets/images/Product_5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "iPad Pro",
+      "desc": "Apple iPad Pro 2020 edition",
+      "price": 799,
+      "color": "#f73984",
+      "image": "assets/images/Product_6.jpg"
+    },
+    {
+      "id": 7,
+      "name": "MacBook Air M1",
+      "desc": "Apple MacBook Air M1 chip",
+      "price": 999,
+      "color": "#c7c7c7",
+      "image": "assets/images/Product_7.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Dell XPS 13",
+      "desc": "Dell XPS 13 Ultrabook",
+      "price": 1099,
+      "color": "#ffffff",
+      "image": "assets/images/Product_8.jpg"
+    },
+    {
+      "id": 9,
+      "name": "OnePlus 11",
+      "desc": "OnePlus 11 flagship smartphone",
+      "price": 749,
+      "color": "#eb0028",
+      "image": "assets/images/Product_9.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Sony WH-1000XM5",
+      "desc": "Sony Noise Cancelling Headphones",
+      "price": 399,
+      "color": "#111111",
+      "image": "assets/images/Product_10.jpg"
+    }
+  ]
+}

@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_catalog/home_page.dart';
 import 'package:flutter_catalog/utilis/routes.dart';
 
 class LoginPage extends StatefulWidget {
+  const LoginPage({super.key});
+
   @override
   State<LoginPage> createState() => _LoginPageState();
 }
@@ -11,92 +12,93 @@ class _LoginPageState extends State<LoginPage> {
   String name = "";
   bool changeButton = false;
 
-  final _formkey = GlobalKey<FormState>();
+  final _formKey = GlobalKey<FormState>();
 
-  moveToHome(BuildContext context) async {
-    if (_formkey.currentState?.validate() ?? false) {
-      setState(() {
-        changeButton = true;
-      });
-      await Future.delayed(Duration(seconds: 1));
-      await Navigator.pushNamed(context, MyRoutes.homeRoute);
-      setState(() {
-        changeButton = false;
-      });
+  Future<void> moveToHome(BuildContext context) async {
+    if (_formKey.currentState?.validate() ?? false) {
+      setState(() => changeButton = true);
+
+      await Future.delayed(const Duration(seconds: 1));
+
+      if (!mounted) return;
+      Navigator.pushReplacementNamed(context, MyRoutes.homeRoute);
+
+      setState(() => changeButton = false);
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: Colors.white,
-      child: SingleChildScrollView(
+    return Scaffold(
+      body: SingleChildScrollView(
         child: Form(
-          key: _formkey,
+          key: _formKey,
           child: Column(
             children: [
-              Image.asset("assets/images/hey_image.png", fit: BoxFit.cover),
-              SizedBox(height: 20.0),
+              Image.asset(
+                "assets/images/hey_image.png",
+                fit: BoxFit.cover,
+                errorBuilder: (_, __, ___) =>
+                    const Icon(Icons.image, size: 100),
+              ),
+              const SizedBox(height: 20),
               Text(
                 "Welcome $name",
-                style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
+                style: const TextStyle(
+                  fontSize: 28,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
-              SizedBox(height: 20.0),
+              const SizedBox(height: 20),
               Padding(
                 padding: const EdgeInsets.symmetric(
-                  vertical: 16.0,
-                  horizontal: 32.0,
+                  vertical: 16,
+                  horizontal: 32,
                 ),
                 child: Column(
                   children: [
                     TextFormField(
-                      decoration: InputDecoration(
+                      decoration: const InputDecoration(
                         hintText: "Enter username",
                         labelText: "Username",
                       ),
-                      validator: (value) {
-                        if (value?.isEmpty ?? true) {
-                          return "Username cannot be empty";
-                        }
-                        return null;
-                      },
-                      onChanged: (value) {
-                        name = value;
-                        setState(() {});
-                      },
+                      validator: (value) => value == null || value.isEmpty
+                          ? "Username cannot be empty"
+                          : null,
+                      onChanged: (value) => setState(() => name = value),
                     ),
                     TextFormField(
                       obscureText: true,
-                      decoration: InputDecoration(
-                        hintText: "Enter passwords",
+                      decoration: const InputDecoration(
+                        hintText: "Enter password",
                         labelText: "Password",
                       ),
                       validator: (value) {
-                        if (value?.isEmpty ?? true) {
-                          return "Passwords cannot be empty";
-                        } else if ((value?.length ?? 0) < 6) {
-                          return "Passwords length should be atleast 6";
+                        if (value == null || value.isEmpty) {
+                          return "Password cannot be empty";
+                        } else if (value.length < 6) {
+                          return "Password must be at least 6 characters";
                         }
                         return null;
                       },
                     ),
-                    SizedBox(height: 40.0),
-
+                    const SizedBox(height: 40),
                     Material(
                       color: Colors.deepPurple,
                       borderRadius: BorderRadius.circular(
                         changeButton ? 50 : 8,
                       ),
+                      clipBehavior: Clip.antiAlias,
                       child: InkWell(
                         onTap: () => moveToHome(context),
                         child: AnimatedContainer(
-                          duration: Duration(seconds: 1),
+                          duration: const Duration(seconds: 1),
                           width: changeButton ? 50 : 150,
                           height: 50,
                           alignment: Alignment.center,
                           child: changeButton
-                              ? Icon(Icons.done, color: Colors.white)
-                              : Text(
+                              ? const Icon(Icons.done, color: Colors.white)
+                              : const Text(
                                   "Login",
                                   style: TextStyle(
                                     color: Colors.white,
