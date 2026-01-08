@@ -40,7 +40,10 @@ class CatalogItem extends StatelessWidget {
     return VxBox(
       child: Row(
         children: [
-          Hero(tag: Key(catalog.id.toString()), child: CatalogImage(image: catalog.image)),
+          Hero(
+            tag: Key(catalog.id.toString()),
+            child: CatalogImage(image: catalog.image),
+          ),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -62,7 +65,7 @@ class CatalogItem extends StatelessWidget {
                         ),
                         shape: MaterialStateProperty.all(StadiumBorder()),
                       ),
-                      child: "Buy".text.make(),
+                      child: "Add to cart".text.make(),
                     ),
                   ],
                 ).pOnly(right: 8.0),

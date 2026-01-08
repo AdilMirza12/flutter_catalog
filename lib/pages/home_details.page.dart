@@ -12,7 +12,7 @@ class HomeDetailPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
+      appBar: AppBar(backgroundColor: Colors.transparent),
       backgroundColor: MyTheme.creamColor,
       bottomNavigationBar: Container(
         color: Colors.white,
@@ -29,8 +29,8 @@ class HomeDetailPage extends StatelessWidget {
                 ),
                 shape: MaterialStateProperty.all(StadiumBorder()),
               ),
-              child: "Buy".text.make(),
-            ).wh(100, 50),
+              child: "Add to cart".text.make(),
+            ).wh(120, 50),
           ],
         ).p32(),
       ),
@@ -61,6 +61,11 @@ class HomeDetailPage extends StatelessWidget {
                           .xl
                           .make(),
                       10.heightBox,
+                      "The iPhone 13, released in 2021, features the powerful A15 Bionic chip, a durable design with flat edges, a 6.1-inch Super Retina XDR (OLED) display, and an advanced dual 12MP camera system with Cinematic mode for video, offering great performance for daily use, gaming, and photography, alongside good battery life and 5G connectivity, remaining a solid option in the used market."
+                          .text
+                          .textStyle(context.captionStyle)
+                          .make()
+                          .p16(),
                     ],
                   ).py64(),
                 ),
