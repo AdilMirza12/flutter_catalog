@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'dart:convert';
@@ -51,7 +50,7 @@ class _HomePageState extends State<HomePage> {
             children: [
               CatalogHeader(),
               if (Catalog.items != null && Catalog.items.isNotEmpty)
-                CatalogList().expand()
+                CatalogList().py16().expand()
               else
                 CircularProgressIndicator().centered().expand(),
             ],
